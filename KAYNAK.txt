@@ -1,0 +1,3 @@
+Beden ve organ noktaları (atlas-*.bin, organ-*/, simge-*.png): BodyParts3D, (c) The Database Center for Life Science, CC Attribution 4.0 International lisansıyla.
+https://creativecommons.org/licenses/by/4.0/
+Yüzeyler noktalara çevrildi, sinirler ve ince damarlar elle eklendi.
